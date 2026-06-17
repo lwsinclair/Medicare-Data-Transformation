@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_encounter_status_mapping",
+  "source_file": "CMS_Data_transformation_package_v40/infolder/varlists.sas",
+  "source_blob_sha": "3c6e9a63916172ec61cd47ac8931700bdb00c4e8",
+  "source_commit": "a50aa6cff79e6ec61a6aa14a1a8580669bf0c8ae",
+  "tier": "real_data",
+  "notes": "Exercises %make_mapping_stus_ipsnfmp from varlists.sas, called as etl_ip.sas calls it (SRC_ADMS, PTNTSTUS, STUS_CD), plus the relevant %add_newvars_encounter length declarations. Maps CMS Inpatient admitting-source / discharge-disposition / discharge-status codes to PCORnet CDM Encounter ADMITTING_SOURCE / DISCHARGE_DISPOSITION / DISCHARGE_STATUS, then crosstabs each source vs mapped output. Substitution: lib_ip claim source replaced with 14 mock rows in autoexec spanning the recognised source codes; encounter output to WORK; merge/hash/ENCOUNTERID-numbering removed as environment, mapping logic intact."
+}

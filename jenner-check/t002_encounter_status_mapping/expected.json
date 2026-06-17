@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-17T05:25:00Z",
+  "_captured_run_id": "r_019ed3fdf5a07851a07108eae2c9104d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 14 rows from ip_raw.",
+    "NOTE: Wrote encounter (14 rows, 7 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

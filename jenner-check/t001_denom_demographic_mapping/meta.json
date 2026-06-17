@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_denom_demographic_mapping",
+  "source_file": "CMS_Data_transformation_package_v40/infolder/etl_denom.sas",
+  "source_blob_sha": "45cb338c4b3f1fa088d64a88bf8f940c3567b983",
+  "source_commit": "a50aa6cff79e6ec61a6aa14a1a8580669bf0c8ae",
+  "tier": "real_data",
+  "notes": "Exercises the %make_mapping_denom code-mapping (RACE_CMS->HISPANIC/RACE, SEX->SEX SELECT/WHEN) and %add_newvars_denom length declarations from etl_denom.sas, plus the three RACE_CMS*HISPANIC / RACE_CMS*RACE / SEX crosstabs etl_denom prints via %stats. Substitution: lib_den MBSF source replaced with 12 mock rows in autoexec whose RACE_CMS/SEX values cover the mapping branches; pcordata output redirected to WORK; ODS PDF / proc printto / hash-dedup / yearly append removed as environment, mapping logic intact."
+}

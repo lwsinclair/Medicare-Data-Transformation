@@ -1,0 +1,8 @@
+{
+  "bundle": "t003_build_harvest",
+  "source_file": "CMS_Data_transformation_package_v40/infolder/build_harvest.sas",
+  "source_blob_sha": "b249c7c5aadc22fa58da81ab11baa374fe25623f",
+  "source_commit": "a50aa6cff79e6ec61a6aa14a1a8580669bf0c8ae",
+  "tier": "real_data",
+  "notes": "build_harvest.sas verbatim apart from two environment path rewrites: output pcordata.harvest -> work.harvest, and SELECT DISTINCT source lib_den.&MBSFTBL.&startyr -> the mock mbsf_abc2016 created in autoexec. The datamart-identity macro vars (NETID/NETNM/DMID/DMNM/DMPLFM, MBSFTBL, startyr) are reproduced from the master file; DMNM uses 'CMS 5 PCT SAMPLE' to avoid a literal-percent macro-quoting distraction in the label. The PROC SQL that constructs the 58-column PCORnet CDM HARVEST metadata table (typed/formatted/informatted columns) is unchanged; PROC PRINT/CONTENTS added to surface the result."
+}

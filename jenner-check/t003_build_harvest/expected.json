@@ -1,0 +1,12 @@
+{
+  "_captured_at": "2026-06-17T05:30:00Z",
+  "_captured_run_id": "r_019ed40009f97e61ba63243c0d3f6b11",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table work.harvest created.",
+    "NOTE: PROC CONTENTS completed: 1 observations, 58 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

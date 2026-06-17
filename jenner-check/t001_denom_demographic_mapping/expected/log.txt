@@ -1,0 +1,38 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Option VALIDVARNAME changed to UPCASE.
+NOTE: DATA denom_raw
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote denom_raw (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA demographic
+
+
+NOTE: Read 12 rows from denom_raw.
+NOTE: Wrote demographic (12 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Option TITLE changed to MBSF_AB Data Transformation.
+NOTE: Option TITLE2 changed to Race (input) to Hispanic (output) mapping crosstab.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_race_cms_in_hispanic.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE2 changed to Race (input) to Race (output) mapping crosstab.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_race_cms_in_race.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: Option TITLE2 changed to Sex (input) to Sex (output) mapping crosstab.
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_sex.spec.json
+NOTE: PROC FREQ statement used.
+NOTE: PROC PRINT data=demographic
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables

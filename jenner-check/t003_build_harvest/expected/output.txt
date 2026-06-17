@@ -1,0 +1,83 @@
+PCORnet CDM HARVEST table built from datamart configuration
+
+
+ networkid          network_name  datamartid         datamart_name  datamart_platform  cdm_version  datamart_claims  datamart_ehr  birth_date_mgmt  enr_start_date_mgmt  admit_date_mgmt  dispense_date_mgmt
+----------  --------------------  ----------  --------------------  -----------------  -----------  ---------------  ------------  ---------------  -------------------  ---------------  ------------------
+CMS         CMS                   FIVEPCT     CMS 5 PCT SAMPLE      5                          4.1  2                1             1                1                    1                1
+
+PCORnet CDM HARVEST table built from datamart configuration
+HARVEST column attributes
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: work.harvest
+Observations:  1
+Variables:     58
+
+Variables (in creation order):
+
+  #  Variable                     Type    Len  Format  Label
+---  ---------------------------  ----  -----  ------  -----
+  1  networkid                    Char     10  $10.    
+  2  network_name                 Char     20  $20.    
+  3  datamartid                   Char     10  $10.    
+  4  datamart_name                Char     20  $20.    
+  5  datamart_platform            Char      2  $2.     
+  6  cdm_version                   Num      8  8.1     
+  7  datamart_claims              Char      2  $2.     
+  8  datamart_ehr                 Char      2  $2.     
+  9  birth_date_mgmt              Char      2  $2.     
+ 10  enr_start_date_mgmt          Char      2  $2.     
+ 11  enr_end_date_mgmt            Char      2  $2.     
+ 12  admit_date_mgmt              Char      2  $2.     
+ 13  discharge_date_mgmt          Char      2  $2.     
+ 14  dx_date_mgmt                 Char      2  $2.     
+ 15  px_date_mgmt                 Char      2  $2.     
+ 16  rx_order_date_mgmt           Char      2  $2.     
+ 17  rx_start_date_mgmt           Char      2  $2.     
+ 18  rx_end_date_mgmt             Char      2  $2.     
+ 19  dispense_date_mgmt           Char      2  $2.     
+ 20  lab_order_date_mgmt          Char      2  $2.     
+ 21  specimen_date_mgmt           Char      2  $2.     
+ 22  result_date_mgmt             Char      2  $2.     
+ 23  measure_date_mgmt            Char      2  $2.     
+ 24  onset_date_mgmt              Char      2  $2.     
+ 25  report_date_mgmt             Char      2  $2.     
+ 26  resolve_date_mgmt            Char      2  $2.     
+ 27  pro_date_mgmt                Char      2  $2.     
+ 28  death_date_mgmt              Char      2  $2.     
+ 29  medadmin_start_date_mgmt     Char      2  $2.     
+ 30  medadmin_stop_date_mgmt      Char      2  $2.     
+ 31  obsclin_date_mgmt            Char      2  $2.     
+ 32  obsgen_date_mgmt             Char      2  $2.     
+ 33  address_period_start_mgmt    Char      2  $2.     
+ 34  address_period_end_mgmt      Char      2  $2.     
+ 35  vx_record_date_mgmt          Char      2  $2.     
+ 36  vx_admin_date_mgmt           Char      2  $2.     
+ 37  vx_exp_date_mgmt             Char      2  $2.     
+ 38  refresh_demographic_date     Char      8  DATE9.  
+ 39  refresh_enrollment_date      Char      8  DATE9.  
+ 40  refresh_encounter_date       Char      8  DATE9.  
+ 41  refresh_diagnosis_date       Char      8  DATE9.  
+ 42  refresh_procedures_date      Char      8  DATE9.  
+ 43  refresh_vital_date           Char      8  DATE9.  
+ 44  refresh_dispensing_date      Char      8  DATE9.  
+ 45  refresh_lab_result_cm_date   Char      8  DATE9.  
+ 46  refresh_condition_date       Char      8  DATE9.  
+ 47  refresh_pro_cm_date          Char      8  DATE9.  
+ 48  refresh_prescribing_date     Char      8  DATE9.  
+ 49  refresh_pcornet_trial_date   Char      8  DATE9.  
+ 50  refresh_death_date           Char      8  DATE9.  
+ 51  refresh_death_cause_date     Char      8  DATE9.  
+ 52  refresh_med_admin_date       Char      8  DATE9.  
+ 53  refresh_obs_clin_date        Char      8  DATE9.  
+ 54  refresh_provider_date        Char      8  DATE9.  
+ 55  refresh_obs_gen_date         Char      8  DATE9.  
+ 56  refresh_hash_token_date      Char      8  DATE9.  
+ 57  refresh_lds_address_hx_date  Char      8  DATE9.  
+ 58  refresh_immunization_date    Char      8  DATE9.  
+
+-------------------------------------------------------------------------------
+
